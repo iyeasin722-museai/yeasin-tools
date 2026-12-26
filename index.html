@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yeasin Tools — বাংলা দৈনন্দিন টুলস</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🛠️ Yeasin Tools</h1>
+  <p>বাংলা দৈনন্দিন টুলস — সব ফ্রি, ব্রাউজারেই চলে, কোনো ডেটা সার্ভারে যায় না।</p>
+</header>
+
+<main>
+  <section class="card" id="age">
+    <h2>🎂 বয়স হিসাব (Age Calculator)</h2>
+    <label>জন্ম তারিখ <input type="date" id="dob"></label>
+    <button onclick="calcAge()">হিসাব করো</button>
+    <p class="result" id="ageResult"></p>
+  </section>
+
+  <section class="card" id="bmi">
+    <h2>⚖️ BMI হিসাব</h2>
+    <label>ওজন (kg) <input type="number" id="weight" min="1" placeholder="60"></label>
+    <label>উচ্চতা (cm) <input type="number" id="height" min="1" placeholder="165"></label>
+    <button onclick="calcBmi()">হিসাব করো</button>
+    <p class="result" id="bmiResult"></p>
+  </section>
+
+  <section class="card" id="password">
+    <h2>🔐 পাসওয়ার্ড জেনারেটর</h2>
+    <label>দৈর্ঘ্য <input type="number" id="pwLen" value="16" min="8" max="64"></label>
+    <button onclick="genPassword()">বানাও</button>
+    <p class="result mono" id="pwResult"></p>
+    <button class="ghost" onclick="copyText('pwResult')">কপি করো</button>
+  </section>
+
+  <section class="card" id="qr">
+    <h2>🔳 QR কোড (টেক্সট/লিংক)</h2>
+    <label>টেক্সট বা লিংক <input type="text" id="qrText" placeholder="https://iyeasin.cyou"></label>
+    <button onclick="makeQr()">QR বানাও</button>
+    <div id="qrBox"></div>
+    <p class="hint">QR ছবি তৈরি হয় qrserver.com API দিয়ে।</p>
+  </section>
+
+  <section class="card" id="unit">
+    <h2>📏 একক রূপান্তর (Unit Converter)</h2>
+    <label>মান <input type="number" id="unitVal" value="1"></label>
+    <label>থেকে
+      <select id="unitFrom">
+        <option value="km">কিলোমিটার</option><option value="mile">মাইল</option>
+        <option value="kg">কেজি</option><option value="lb">পাউন্ড</option>
+        <option value="c">সেলসিয়াস</option><option value="f">ফারেনহাইট</option>
+      </select>
+    </label>
+    <button onclick="convertUnit()">রূপান্তর করো</button>
+    <p class="result" id="unitResult"></p>
+  </section>
+</main>
+
+<footer><p>© 2026 MD Yeasin Ali · <a href="https://iyeasin.cyou">iyeasin.cyou</a></p></footer>
+<script src="app.js"></script>
+</body>
+</html>

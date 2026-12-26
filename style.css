@@ -1,0 +1,19 @@
+*{box-sizing:border-box}
+body{font-family:system-ui,'Noto Sans Bengali',sans-serif;margin:0;background:#0b1226;color:#eef2ff}
+header{text-align:center;padding:2rem 1rem 1rem}
+header h1{margin:0;font-size:2.2rem}
+header p{color:#aab6e8}
+main{max-width:760px;margin:0 auto;padding:1rem;display:grid;gap:1rem}
+.card{background:#151d3d;border:1px solid #27336b;border-radius:16px;padding:1.2rem}
+.card h2{margin-top:0;font-size:1.2rem}
+label{display:block;margin:.6rem 0;color:#c6cfF5}
+input,select{width:100%;padding:.6rem;margin-top:.3rem;border-radius:10px;border:1px solid #33408a;background:#0b1226;color:#fff;font-size:1rem}
+button{background:#3b82f6;color:#fff;border:0;padding:.6rem 1.2rem;border-radius:10px;font-size:1rem;cursor:pointer;margin-top:.4rem}
+button:hover{background:#2563eb}
+button.ghost{background:transparent;border:1px solid #3b82f6;color:#93c5fd}
+.result{font-size:1.1rem;min-height:1.4em;color:#fde68a;word-break:break-all}
+.mono{font-family:ui-monospace,monospace}
+.hint{color:#8b97c9;font-size:.85rem}
+#qrBox img{background:#fff;padding:8px;border-radius:12px;margin-top:.8rem;max-width:220px}
+footer{text-align:center;color:#8b97c9;padding:1.5rem}
+footer a{color:#93c5fd}
